@@ -1,0 +1,7 @@
+langchain>=0.0.300
+langchain-community>=0.0.300
+chromadb>=0.3.34
+ollama>=0.1.0
+faiss-cpu; platform_system != 'Windows'
+# On Windows, install faiss via conda if needed or omit (Chroma will work without faiss).
+# Switched to OllamaEmbeddings to avoid TensorFlow DLL issues on Windows.
